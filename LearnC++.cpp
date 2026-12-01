@@ -16,5 +16,5 @@ int main(){
     return 0;
 }
 
-// g++ -std=c++17 LearnC++.cpp -o LearnC++ (compile)
+// g++ -std=c++17 LearnC++.cpp -o LearnC++ OR  g++ ./<folder name (if any)>/<filename>.cpp -o <filename>.exe(compile)
 // .\LearnC++.exe (execution)

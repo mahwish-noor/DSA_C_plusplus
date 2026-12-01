@@ -64,7 +64,7 @@ void doSomething(int &num,string &name){
 int main(){
     int num = 10;
     string n = "Raj";
-    doSomething(num,n);  // pass by value
+    doSomething(num,n);  // ]==pass by value
     cout << num << n <<endl; // no change in original string n
     return 0;
 }
